@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VocalFlow Windows</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #1e1e1e; color: #fff; padding: 20px; text-align: center; }
+        .balance-card { background: #2d2d2d; padding: 15px; border-radius: 8px; margin: 10px 0; }
+        .balance-value { font-size: 24px; font-weight: bold; color: #4CAF50; margin-top: 5px; }
+        #status { margin-top: 20px; font-style: italic; color: #aaa; }
+        .btn { background: #0078D7; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; margin-top: 10px; font-weight: bold; }
+        .btn.recording { background: #E81123; }
+    </style>
+</head>
+<body>
+    <h2>VocalFlow</h2>
+    
+    <div class="balance-card">
+        <div>Deepgram Balance</div>
+        <div class="balance-value" id="dg-balance">Loading...</div>
+    </div>
+
+    <div class="balance-card">
+        <div>Groq Balance</div>
+        <div class="balance-value" id="groq-balance">Loading...</div>
+    </div>
+
+    <button id="recordBtn" class="btn">Start Recording (Ctrl+Shift+R)</button>
+    <div id="status">Ready.</div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
