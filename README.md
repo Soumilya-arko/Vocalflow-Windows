@@ -2,8 +2,6 @@
 
 A lightweight, native Windows clone of the VocalFlow macOS application built using Electron. This application runs quietly in the background, captures microphone input via a global shortcut, transcribes the audio using Deepgram, enhances the text using Groq's LLM, and automatically injects the polished text into any active text field.
 
-**Developed as an assignment for the Software Development Intern role at VocalLabs.**
-
 ---
 
 ## ✨ Features Implemented
